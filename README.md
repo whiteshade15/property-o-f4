@@ -15,6 +15,11 @@ improving the previous upper bound f(4) ≤ 60 given by the general construction
 Kusch, Lamaison, Micek and Tran, (⌊k/2⌋ + 1)·k! − ⌊k/2⌋·(k − 1)! = 72 − 12 = 60 for k = 4.
 The lower bound f(4) ≥ 4! + 1 = 25 is unchanged.
 
+**Vertices.** The example has only 8 vertices, so the minimum number n(4) of vertices of an oriented
+4-graph with Property O satisfies n(4) ≤ 8. Since C(6,4) = 15 < 25 tuples are too few, n(4) ≥ 7.
+Whether 7 vertices suffice is open (short local searches and SAT runs on 7 vertices found no example
+and no proof of impossibility).
+
 ## Check it
 
     python3 verify.py f4_52.txt
